@@ -2,7 +2,7 @@
   Hi <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px">, I'm Kripa Sharma
 </h1>
 
-<h3 align="center">🎓 CSE Student | 💻 Python & Web Development Enthusiast | 🚀 Passionate Learner</h3>
+<h3 align="center">🎓 CSE Student | 💻 Python & AI/ML Enthusiast | 🚀 Passionate Learner</h3>
 <img align="right" alt="coding" width="300" src="https://user-images.githubusercontent.com/74038190/219923809-b86dc415-a0c2-4a38-bc88-ad6cf06395a8.gif">
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=kripa-sharma09&label=Profile%20views&color=0e75b6&style=flat" alt="kripa-sharma09" /> </p>
