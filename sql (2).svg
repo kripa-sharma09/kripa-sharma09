@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="12 12 376 376">
+  <defs>
+    
+    <clipPath id="top-cap-clip">
+      <ellipse cx="200" cy="116" rx="146" ry="86" />
+    </clipPath>
+  </defs>
+
+  <style>
+    /* 6-second seamless loop matching the video */
+    .sql-spin {
+      transform-origin: 0px 0px;
+      animation: spinSql 6s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite;
+    }
+
+    /* Base ring segments subtly rotating/pulsing */
+    .orbit-outer {
+      transform-origin: 200px 282px;
+      animation: orbitShift 6s ease-in-out infinite;
+    }
+
+    /* Blinking server status LEDs across the 3 tiers */
+    .led-1 { animation: blinkYellow 6s ease-in-out infinite; }
+    .led-2 { animation: blinkYellow 6s ease-in-out 0.6s infinite; }
+    .led-3 { animation: blinkYellow 6s ease-in-out 1.2s infinite; }
+    .led-4 { animation: blinkYellow 6s ease-in-out 1.8s infinite; }
+    .led-5 { animation: blinkYellow 6s ease-in-out 2.4s infinite; }
+    .led-6 { animation: blinkYellow 6s ease-in-out 3.0s infinite; }
+    .led-7 { animation: blinkYellow 6s ease-in-out 3.6s infinite; }
+    .led-8 { animation: blinkYellow 6s ease-in-out 4.2s infinite; }
+    .led-9 { animation: blinkYellow 6s ease-in-out 4.8s infinite; }
+
+    /* SQL text on the isometric top face:
+       0s - 1.3s: Holds upright facing viewer
+       1.3s - 2.2s: Rotates 180° on the top ellipse plane
+       2.2s - 3.8s: Holds inverted position
+       3.8s - 4.7s: Rotates 180° back to upright
+       4.7s - 6.0s: Holds upright before loop repeats */
+    @keyframes spinSql {
+      0%, 22% {
+        transform: rotate(0deg);
+      }
+      36%, 64% {
+        transform: rotate(180deg);
+      }
+      78%, 100% {
+        transform: rotate(360deg);
+      }
+    }
+
+    @keyframes blinkYellow {
+      0%, 100% {
+        fill: #2B3945;
+      }
+      18%, 42% {
+        fill: #FFD23F;
+      }
+      58% {
+        fill: #2B3945;
+      }
+    }
+
+    @keyframes orbitShift {
+      0%, 100% {
+        opacity: 0.9;
+      }
+      50% {
+        opacity: 0.45;
+      }
+    }
+  </style>
+
+  
+  <g fill="none" stroke-linecap="round">
+    
+    <path class="orbit-outer" d="M 48 252 A 168 98 0 0 0 165 376" stroke="#A7B5C2" stroke-width="11" />
+    <path class="orbit-outer" d="M 192 379 A 168 98 0 0 0 364 268" stroke="#7E92A4" stroke-width="11" />
+    <path class="orbit-outer" d="M 358 242 A 168 98 0 0 0 332 215" stroke="#A7B5C2" stroke-width="11" />
+    <path class="orbit-outer" d="M 68 215 A 168 98 0 0 0 46 238" stroke="#A7B5C2" stroke-width="11" />
+
+    
+    <path d="M 92 328 A 145 84 0 0 0 282 342" stroke="#4A90D9" stroke-width="6" />
+  </g>
+
+  
+  <g id="sql-cylinder" stroke="#2D3741" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round">
+    
+    <path d="M 54 226 L 54 278 A 146 86 0 0 0 346 278 L 346 226 Z" fill="#1A82CE" />
+
+    
+    <path d="M 54 171 L 54 226 A 146 86 0 0 0 346 226 L 346 171 Z" fill="#2BA8E2" />
+
+    
+    <path d="M 54 116 L 54 171 A 146 86 0 0 0 346 171 L 346 116 Z" fill="#66C7EC" />
+
+    
+    <ellipse cx="200" cy="116" rx="146" ry="86" fill="#3871C1" />
+
+    
+    <path d="M 72 114 A 128 73 0 0 1 324 102" fill="none" stroke="#5C94DF" stroke-width="4" />
+  </g>
+
+  
+  <g clip-path="url(#top-cap-clip)">
+    
+    <g transform="translate(200, 116) scale(1, 0.59)">
+      <g class="sql-spin">
+        <text x="0" y="28" text-anchor="middle" font-family="Arial Black, Impact, system-ui, -apple-system, sans-serif" font-weight="900" font-size="94" letter-spacing="4" fill="#FFFFFF" transform="rotate(24)">SQL</text>
+      </g>
+    </g>
+  </g>
+
+  
+  
+  <g transform="translate(0, 2)">
+    <rect class="led-1" x="266" y="182" width="16" height="8" rx="4" transform="rotate(-17 274 186)" />
+    <rect class="led-2" x="290" y="174" width="16" height="8" rx="4" transform="rotate(-21 298 178)" />
+    <rect class="led-3" x="313" y="164" width="16" height="8" rx="4" transform="rotate(-26 321 168)" />
+  </g>
+
+  
+  <g transform="translate(0, 57)">
+    <rect class="led-4" x="266" y="182" width="16" height="8" rx="4" transform="rotate(-17 274 186)" />
+    <rect class="led-5" x="290" y="174" width="16" height="8" rx="4" transform="rotate(-21 298 178)" />
+    <rect class="led-6" x="313" y="164" width="16" height="8" rx="4" transform="rotate(-26 321 168)" />
+  </g>
+
+  
+  <g transform="translate(0, 112)">
+    <rect class="led-7" x="266" y="182" width="16" height="8" rx="4" transform="rotate(-17 274 186)" />
+    <rect class="led-8" x="290" y="174" width="16" height="8" rx="4" transform="rotate(-21 298 178)" />
+    <rect class="led-9" x="313" y="164" width="16" height="8" rx="4" transform="rotate(-26 321 168)" />
+  </g>
+</svg>
