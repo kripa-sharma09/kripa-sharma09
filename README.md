@@ -43,7 +43,7 @@
             <br>OpenCV
         </td>
         <td align="center" width="90">
-            <img src="https://github.com/kripa-sharma09/kripa-sharma09/blob/main/SQL.svg" alt="SQL" width="57" height="57" />
+            <img src="https://github.com/kripa-sharma09/kripa-sharma09/blob/main/sql%20(2).svg" alt="SQL" width="57" height="57" />
             <br>SQL
         </td>
         <td align="center" width="90">
