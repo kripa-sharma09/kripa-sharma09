@@ -35,19 +35,19 @@
             <br>Python
         </td>
         <td align="center" width="90">
-            <img src="https://techstack-generator.vercel.app/java-icon.svg" alt="Java" width="55" height="55" />
+            <img src="https://github.com/kripa-sharma09/kripa-sharma09/blob/main/java-icon-animated.svg" alt="Java" width="62" height="62" />
             <br>Java
         </td>
         <td align="center" width="90">
-            <img src="https://github.com/kripa-sharma09/kripa-sharma09/blob/main/opencv-icon-animated%20(1).svg?raw=true" alt="OpenCV" width="55" height="55" />
+            <img src="https://github.com/kripa-sharma09/kripa-sharma09/blob/main/OpenCV.svg" alt="OpenCV" width="46" height="46" />
             <br>OpenCV
         </td>
         <td align="center" width="90">
-            <img src="https://techstack-generator.vercel.app/mysql-icon.svg" alt="SQL" width="55" height="55" />
+            <img src="https://github.com/kripa-sharma09/kripa-sharma09/blob/main/SQL.svg" alt="SQL" width="57" height="57" />
             <br>SQL
         </td>
         <td align="center" width="90">
-            <img src="https://techstack-generator.vercel.app/github-icon.svg" alt="GitHub" width="55" height="55" />
+            <img src="https://github.com/kripa-sharma09/kripa-sharma09/blob/main/github.svg" alt="GitHub" width="62" height="62" />
             <br>GitHub
         </td>
     </tr>
