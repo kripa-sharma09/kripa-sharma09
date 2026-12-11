@@ -31,7 +31,7 @@
 <table>
     <tr>
         <td align="center" width="90">
-            <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="Python" width="55" height="55" />
+            <img src="https://github.com/kripa-sharma09/kripa-sharma09/blob/main/python-icon-animated%20(1).svg" alt="Python" width="55" height="55" />
             <br>Python
         </td>
         <td align="center" width="90">
