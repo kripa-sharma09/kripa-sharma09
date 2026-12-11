@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    
+    
+    <path id="c-ring" d="M -50.87 81.41
+         A 96 96 0 1 1 50.87 81.41
+         L 23.32 37.31
+         A 44 44 0 1 0 -23.32 37.31
+         Z" />
+  </defs>
+
+  <style>
+    /* Slow 6s loop */
+    .wheel {
+      transform-origin: 200px 218px;
+      animation: spinWheel 6s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite;
+    }
+
+    .ring-red {
+      animation: breatheRed 6s ease-in-out infinite;
+    }
+
+    .ring-green {
+      animation: breatheGreen 6s ease-in-out infinite;
+    }
+
+    .ring-blue {
+      animation: breatheBlue 6s ease-in-out infinite;
+    }
+
+    /* Smooth 120° step rotation around center */
+    @keyframes spinWheel {
+      0%, 14% {
+        transform: rotate(0deg);
+      }
+      30%, 46% {
+        transform: rotate(120deg);
+      }
+      62%, 78% {
+        transform: rotate(240deg);
+      }
+      92%, 100% {
+        transform: rotate(360deg);
+      }
+    }
+
+    /* Keep exact static transform matrix at rest so SVG transform attribute matches */
+    @keyframes breatheRed {
+      0%, 100% {
+        transform: translate(200px, 106px) scale(1);
+      }
+      22% {
+        transform: translate(200px, 98px) scale(1.03);
+      }
+      38% {
+        transform: translate(200px, 106px) scale(1);
+      }
+    }
+
+    @keyframes breatheGreen {
+      0%, 33%, 100% {
+        transform: translate(103px, 274px) rotate(-120deg) scale(1);
+      }
+      55% {
+        transform: translate(96px, 278px) rotate(-120deg) scale(1.03);
+      }
+      70% {
+        transform: translate(103px, 274px) rotate(-120deg) scale(1);
+      }
+    }
+
+    @keyframes breatheBlue {
+      0%, 66%, 100% {
+        transform: translate(297px, 274px) rotate(120deg) scale(1);
+      }
+      85% {
+        transform: translate(304px, 278px) rotate(120deg) scale(1.03);
+      }
+      96% {
+        transform: translate(297px, 274px) rotate(120deg) scale(1);
+      }
+    }
+  </style>
+
+  
+  <g class="wheel">
+    
+    <use href="#c-ring" class="ring-red" fill="#FF2B3A" transform="translate(200, 106)" />
+
+    
+    <use href="#c-ring" class="ring-green" fill="#7CD957" transform="translate(103, 274) rotate(-120)" />
+
+    
+    <use href="#c-ring" class="ring-blue" fill="#008BFF" transform="translate(297, 274) rotate(120)" />
+  </g>
+</svg>
