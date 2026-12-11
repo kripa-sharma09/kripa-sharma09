@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="82 78 236 226">
+  <style>
+    /* 2-second seamless loop matching the video */
+    .sql-banner {
+      transform-origin: 200px 210px;
+      animation: tiltBanner 2s ease-in-out infinite;
+    }
+
+    .line-1 {
+      transform-origin: 132px 124px;
+      animation: pulseLine1 2s ease-in-out infinite;
+    }
+
+    .line-2 {
+      transform-origin: 132px 141px;
+      animation: pulseLine2 2s ease-in-out infinite;
+    }
+
+    .line-3 {
+      transform-origin: 132px 158px;
+      animation: pulseLine3 2s ease-in-out infinite;
+    }
+
+    /* Matches the gentle clockwise -&gt; counter-clockwise -&gt; upright tilt */
+    @keyframes tiltBanner {
+      0%, 10% {
+        transform: rotate(0deg);
+      }
+      30% {
+        transform: rotate(3.2deg);
+      }
+      55% {
+        transform: rotate(-3.2deg);
+      }
+      78%, 100% {
+        transform: rotate(0deg);
+      }
+    }
+
+    /* Subtle breathing on the 3 yellow text lines */
+    @keyframes pulseLine1 {
+      0%, 100% { transform: scaleX(1); }
+      35%      { transform: scaleX(0.92); }
+      65%      { transform: scaleX(1.03); }
+    }
+
+    @keyframes pulseLine2 {
+      0%, 100% { transform: scaleX(1); }
+      45%      { transform: scaleX(0.94); }
+      75%      { transform: scaleX(1.02); }
+    }
+
+    @keyframes pulseLine3 {
+      0%, 100% { transform: scaleX(1); }
+      55%      { transform: scaleX(0.90); }
+      85%      { transform: scaleX(1.04); }
+    }
+  </style>
+
+  
+  <g id="document-sheet">
+    
+    <path d="M 112 104
+         Q 112 88, 128 88
+         L 246 88
+         L 288 130
+         L 288 278
+         Q 288 294, 272 294
+         L 128 294
+         Q 112 294, 112 278
+         Z" fill="#FFFFFF" stroke="#232323" stroke-width="6.5" stroke-linejoin="round" />
+
+    
+    <path d="M 246 88
+         L 246 116
+         Q 246 130, 260 130
+         L 288 130
+         Z" fill="#FFC312" stroke="#232323" stroke-width="6.5" stroke-linejoin="round" />
+
+    
+    <line class="line-1" x1="134" y1="122" x2="196" y2="122" stroke="#FFC312" stroke-width="6.5" stroke-linecap="round" />
+    <line class="line-2" x1="134" y1="139" x2="216" y2="139" stroke="#FFC312" stroke-width="6.5" stroke-linecap="round" />
+    <line class="line-3" x1="134" y1="156" x2="178" y2="156" stroke="#FFC312" stroke-width="6.5" stroke-linecap="round" />
+  </g>
+
+  
+  <g class="sql-banner">
+    
+    <path d="M 112 162 L 94 176 L 112 176 Z" fill="#232323" stroke="#232323" stroke-width="4" stroke-linejoin="round" />
+
+    
+    <path d="M 288 162 L 306 176 L 288 176 Z" fill="#232323" stroke="#232323" stroke-width="4" stroke-linejoin="round" />
+
+    
+    <rect x="94" y="176" width="212" height="70" rx="3" ry="3" fill="#FFFFFF" stroke="#232323" stroke-width="6.5" stroke-linejoin="round" />
+
+    
+    <g fill="none" stroke="#FFC312" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round">
+      
+      <path d="M 171 198 C 166 192, 148 192, 148 201 C 148 211, 173 209, 173 220 C 173 230, 153 230, 146 223" />
+
+      
+      <circle cx="201" cy="210" r="16" />
+      <line x1="205" y1="216" x2="218" y2="229" />
+
+      
+      <path d="M 234 194 L 234 227 L 256 227" />
+    </g>
+  </g>
+</svg>
